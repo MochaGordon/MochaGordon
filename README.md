@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there, I'm MochaGordon 🪐
 
-<!--
-**MochaGordon/MochaGordon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer · native Japanese, learning Finnish
 
-Here are some ideas to get you started:
+> Hi there! I'm a site reliability engineer who enjoys pixel art. Native Bulgarian, learning Turkish. Getting better at OCaml.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+`JavaScript & Node.js` · `Haskell` · `PHP` · `JavaScript & React` · `Python & SQL` · `TypeScript` · `TypeScript, React & Node.js`.
+
+**What are you interested in?**
+Mostly testing and type systems.
+
+**Which languages do you speak?**
+Speaks Russian & Slovak.
